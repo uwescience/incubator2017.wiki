@@ -4,4 +4,4 @@ This wiki contains various raw materials from the 2017 eScience incubator progra
 
 ## Week 1 Tasks
 
-- create a wiki page for your project with a "Project Charter". This should basically be a description of your project, specifically noting **Criteria of Success** and **Schedule for Deliverables**. A good example of this can be found in the [Repeating Earthquake Detection Charter](https://github.com/uwescience/incubator/wiki/Repeating-Earthquake-Detector-(REDPy)-Charter) from the 2014 incubator
+- create a wiki page for your project with a "Project Charter" (use the green "New Page" button ↗) . This should basically be a description of your project, specifically noting **Criteria of Success** and **Schedule for Deliverables**. A good example of this can be found in the [Repeating Earthquake Detection Charter](https://github.com/uwescience/incubator/wiki/Repeating-Earthquake-Detector-(REDPy)-Charter) from the 2014 incubator
