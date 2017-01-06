@@ -10,18 +10,18 @@ The overall goal of this project is to develop a suite of objective, automated p
 
 1. Construct a pipeline to query and download data from the [OOI data repository] (http://oceanobservatories.org/data-portal/). We will contact the OOI data management team and see if this may be of use to them. The current target data set is from the [OOI Cabled Array nodes off Oregon Coast] (http://oceanobservatories.org/wp-content/uploads/2014/12/Cabled_Array_Map_2014-12-021.jpg).
 
-- Convert existing sonar echo feature extraction code from Matlab into Python and use them to process the target data set. The features include the absolute values and the statistical distribution of echo amplitudes received from the same ensonified water volume at different frequencies.
+2. Convert existing sonar echo feature extraction code from Matlab into Python and use them to process the target data set. The features include the absolute values and the statistical distribution of echo amplitudes received from the same ensonified water volume at different frequencies.
 
-- Identify and test a few library methods that may be useful for parsing echogram, compare performance, and identify areas that require algorithm improvements or implementation of new algorithms.
+3. Identify and test a few library methods that may be useful for parsing echogram, compare performance, and identify areas that require algorithm improvements or implementation of new algorithms.
 
-- Formulate the problem using structured deconvolution with dynamic constraints, make necessary changes and apply existing algorithms with help from Prof. Sasha Aravkin, and test and compare with results from library methods.
+4. Formulate the problem using structured deconvolution with dynamic constraints, make necessary changes and apply existing algorithms with help from Prof. Sasha Aravkin, and test and compare with results from library methods.
 
 
 The longer term goals after the Incubator include:
 
-- Interpret the parsed echogram into compositions of marine organisms. This will be pursued in collaboration with scientists from the [NOAA Northwest Fisheries Science Center] (https://www.nwfsc.noaa.gov/) who are familiar with the local fauna.
+1. Interpret the parsed echogram into compositions of marine organisms. This will be pursued in collaboration with scientists from the [NOAA Northwest Fisheries Science Center] (https://www.nwfsc.noaa.gov/) who are familiar with the local fauna.
 
-- Enable cloud computing for established processing algorithms and make the code available to a wider user base in the fisheries and biological oceanography community.
+2. Enable cloud computing for established processing algorithms and make the code available to a wider user base in the fisheries and biological oceanography community.
 
 
 
