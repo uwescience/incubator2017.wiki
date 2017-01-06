@@ -5,27 +5,31 @@ We aim to develop a new tool for automated detection and analysis of turbulent s
 
 # Objectives
 
-The primary objective of this project will be to establish the most appropriate ML tool for the study of turbulent vector fields and then to apply it to sets of experimental turbulent boundary layer data. 
+The primary objective of this project will be to establish the most appropriate ML tool for the study of turbulent vector fields and then to apply it to sets of experimental turbulent boundary layer data. This work will be conducted in Python with available libraries. 
 
 Over the course of the incubator we will implement ML routines to satisfy the following criteria:
 
 * A major difficulty will be the identification of structures across a wide range of physical scales and flow velocities since turbulent structures may be topologically similar but convect at different speeds and have a range of sizes. As such, preference will be given to routines that offer some form of scale invariance. 
 * Dimensional reduction techniques such as PCA (POD) or LLE can be leveraged to identify a set of topological modes that may separate different structures into groups that can be used for the training of a ML algorithm. These methods may identify/classify a range of interesting structures on their own, as well. 
-* Datasets o 
+* Supervised learning algorithms can then be trained using sets of identified structures for the efficient tagging of flow topologies in large datasets. 
 
 # Success Criteria
-
+The success of this project will be determined through the automated identification of turbulent structures in either of the following ways
+1. The identification of physically relevant structural modes using dimensionality reduction techniques. 
+2. The automated tagging of hairpin vortices in any two dimensional vector field using a trained algorithm or number of processing steps. 
 
 # Deliverable Schedule 
 
-First Half - Data exploration with unsupervised learning
-Week 3: POD on small snapshots of data localized on potential hairpins or randomized
+Much of this work is dependent on initial test results and as a result is less detailed toward the end of the project. 
 
-Week 4: LLE on same data as week 3 and play with different options. 
+**First Half** - Data exploration with unsupervised learning
+Week 3: POD on small snapshots of data localized on potential hairpins or randomized subsets. 
 
-Week 5: Explore multi-scale features and weather it is relevant. Scale independent feature representation - re-interpolation, fourier modes or wavelets.
+Week 4: LLE on same data as week 3. The aim will be to play with different processing options and compare and contrast the results.  
 
-Second Half- Data classification pipeline
+Week 5: Explore multi-scale features of the flow and ability to capture them. Examine the inclusion of scale independent feature representation options (re-interpolation, fourier modes or wavelets) in order to improve classification of structures identified in Weeks 3 & 4.
 
-Weeks 6-10 - Learn what we have learned about feature identification to set up a classification pipeline to compute statistics of identified structures. 
+**Second Half** - Data classification pipeline
+
+Weeks 6-10 - Examine what we have learned about feature identification to set up a classification pipeline to compute statistics of identified structures. 
 
