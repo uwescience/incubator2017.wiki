@@ -14,8 +14,10 @@ Over the course of the incubator we will implement ML routines to satisfy the fo
 * Supervised learning algorithms can then be trained using sets of identified structures for the efficient tagging of flow topologies in large datasets. 
 
 # Success Criteria
-The success of this project will be determined through the automated identification of turbulent structures in either of the following ways
+The success of this project will be determined through the automated identification of turbulent structures in either of the following ways:
+
 1. The identification of physically relevant structural modes using dimensionality reduction techniques. 
+
 2. The automated tagging of hairpin vortices in any two dimensional vector field using a trained algorithm or number of processing steps. 
 
 # Deliverable Schedule 
