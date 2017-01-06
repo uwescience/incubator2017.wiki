@@ -8,9 +8,9 @@ To overcome these challenges, we will develop a suite of data-driven machine lea
 # Objectives
 The overall goal of this project is to develop a suite of objective, automated processing methods to interpret water-column echosounder data for biological information. The specific goal during the Incubator is a proof-of-concept study using a more confined set of data (e.g., one season) and use the results as basis of future development and continuing collaboration. The key objectives are:
 
-- Construct a pipeline to query and download data from the [OOI data repository] (http://oceanobservatories.org/data-portal/). This will facilitate getting data for any later analysis. We will contact the OOI data management team and see if that may be of use to them. The current target data set(s) are echosounder data collected from the [OOI Cabled Array nodes off Oregon Coast] (http://oceanobservatories.org/wp-content/uploads/2014/12/Cabled_Array_Map_2014-12-021.jpg).
+1. Construct a pipeline to query and download data from the [OOI data repository] (http://oceanobservatories.org/data-portal/). We will contact the OOI data management team and see if this may be of use to them. The current target data set is from the [OOI Cabled Array nodes off Oregon Coast] (http://oceanobservatories.org/wp-content/uploads/2014/12/Cabled_Array_Map_2014-12-021.jpg).
 
-- Convert a set of existing sonar echo feature extraction code from Matlab into Python and use them to process the target data set. The features include the absolute values and the statistical distribution of echo amplitudes received from the same ensonified water volume at different frequencies. _(put in an example here)_
+- Convert existing sonar echo feature extraction code from Matlab into Python and use them to process the target data set. The features include the absolute values and the statistical distribution of echo amplitudes received from the same ensonified water volume at different frequencies.
 
 - Identify and test a few library methods that may be useful for parsing echogram, compare performance, and identify areas that require algorithm improvements or implementation of new algorithms.
 
