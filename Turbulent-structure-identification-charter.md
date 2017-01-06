@@ -5,7 +5,13 @@ We aim to develop a new tool for automated detection and analysis of turbulent s
 
 # Objectives
 
-* 
+The primary objective of this project will be to establish the most appropriate ML tool for the study of turbulent vector fields and then to apply it to sets of experimental turbulent boundary layer data. 
+
+Over the course of the incubator we will implement ML routines to satisfy the following criteria:
+
+* A major difficulty will be the identification of structures across a wide range of physical scales and flow velocities since turbulent structures may be topologically similar but convect at different speeds and have a range of sizes. As such, preference will be given to routines that offer some form of scale invariance. 
+* Dimensional reduction techniques such as PCA (POD) or LLE can be leveraged to identify a set of topological modes that may separate different structures into groups that can be used for the training of a ML algorithm. These methods may identify/classify a range of interesting structures on their own, as well. 
+* Datasets o 
 
 # Success Criteria
 
