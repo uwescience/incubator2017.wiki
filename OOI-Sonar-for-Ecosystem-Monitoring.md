@@ -19,18 +19,27 @@ The overall goal of this project is to develop a suite of objective, automated p
 
 The longer term goals after the Incubator include:
 
-1. Interpret the parsed echogram into compositions of marine organisms. This will be pursued in collaboration with scientists from the [NOAA Northwest Fisheries Science Center] (https://www.nwfsc.noaa.gov/) who are familiar with the local fauna.
+1. Interpret the parsed echogram into compositions of marine organisms via a combination of physics-based acoustic scattering models and inversion methods. This will be pursued in collaboration with scientists from the [NOAA Northwest Fisheries Science Center (NWFSC)] (https://www.nwfsc.noaa.gov/) who are familiar with the local fauna.
 
 2. Enable cloud computing for established processing algorithms and make the code available to a wider user base in the fisheries and biological oceanography community.
 
 
 
-
 # Success Criteria
+We will use the following methods to evaluate the success of the developed algorithms:
 
+1. Apply the developed algorithms to a set of simulated data with patches of varying composition of organisms at different depths (known ground-truth) and examine the algorithm performance.
 
+2. Apply the developed algorithms to a set of real data which were "ground-truthed" using net-tows. I will contact scientists at NOAA NWFSC scientists to determine relevant data sections.
+
+3. Compare the outputs of the developed algorithms to those from conventional methods that employ empirically determined _hard_ threshold.
 
 
 
 # Deliverable Schedule
 
+- Now - Jan 27: Getting the _data cube_ ready for method development. The data cube is a 3D array in which the dimensions are 1) depth (echo time series from a single sonar ping), 2) time (across multiple pings), and 3) multi-frequency echo features.
+
+- Jan 27 - Midterm: Explore and apply library methods for segmenting echogram based on the data cube.
+
+- Midterm - Final: Continue using library methods and develop new formulation using structured deconvolution for segmenting echogram. Investigate inversion methods for interpreting organism composition in the segmented echogram.
