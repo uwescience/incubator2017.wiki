@@ -38,8 +38,8 @@ We will use the following methods to evaluate the success of the developed algor
 
 # Deliverable Schedule
 
-- Now - Jan 27: Getting the _data cube_ ready for method development. The data cube is a 3D array in which the dimensions are 1) depth (echo time series from a single sonar ping), 2) time (across multiple pings), and 3) multi-frequency echo features.
+- Now-Jan 27: Getting the _data cube_ ready for method development. The data cube is a 3D array in which the dimensions are 1) depth (echo time series from a single sonar ping), 2) time (across multiple pings), and 3) multi-frequency echo features.
 
-- Jan 27 - Midterm: Explore and apply library methods for segmenting echogram based on the data cube.
+- Jan 27-Midterm: Explore and apply library methods for segmenting echogram based on the data cube.
 
-- Midterm - Final: Continue using library methods and develop new formulation using structured deconvolution for segmenting echogram. Investigate inversion methods for interpreting organism composition in the segmented echogram.
+- Midterm-Final: Continue using library methods and develop new formulation using structured deconvolution for segmenting echogram. Investigate inversion methods for interpreting organism composition in the segmented echogram.
