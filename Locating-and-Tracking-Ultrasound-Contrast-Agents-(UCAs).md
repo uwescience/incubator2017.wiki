@@ -23,10 +23,6 @@ however, it has not focused on microbubbles in physiologically realistic flows. 
 behavior of microbubbles in medium sized blood vessels under both uniform and pulsatile flows at a
 range of physiologically relevant Reynolds and Womersley numbers.
 
-(1) the recognition of relevant objects and their separation from the background in every frame (the segmentation step) and (2) the association of segmented objects from frame to frame and making connections (the linking step).
-v
-
-
 In our experiments, high speed images are taken of microbubbles in a simulated in-vitro flow
 loop that replicates physiological flow conditions. During the imaging, microbubbles are insonified at
 different diagnostic ultrasound settings (varying center frequency, pulse repetition frequency, etc.),
@@ -44,46 +40,46 @@ this process which affects the results of our particle tracking code.
 ## Objectives:
 Previously, we have utilized built-in global and local thresholding algorithms in ImageJ/FIJIl; however, these algorithms do not perform well due to the low contrast between the microbubbles and the background in our images. There are a large number of ‘false’ bubbles detected which affects the results of our particle tracking code. In order to improve our results, we would like to do the following:
 
-1. Improve image segmentation: We will determine the best image segmentation algorithm to use
+1. __**Improve image segmentation**__: We will determine the best image segmentation algorithm to use
 with low-contrast images in order to separate the microbubbles (foreground) from the background
 of the images and to minimize the number of ‘false’ bubble detections. 
 
-2. Detect in-focus particles: We will use a learning algorithm such as K-means to determine
+2. __**Detect in-focus particles**__: We will use a learning algorithm such as K-means to determine
 whether or not a particle is in focus, as out-of-focus particles produce spurious tracking results.
 We propose using the mean greyscale intensity value of the particle or the degree of contrast
 between the particle and the surrounding background pixel values as input to the algorithm.
 
-3. Validate results using ground truth images: We can assess how well the segmentation algorithm works by using synthetic images generated to have similar particle seeding and contrast levels as our experimental images. With synthetic images, we know the exact location and size of the particles in each image, so we can quantify the performance of the segmentation method. 
+3. __**Validate results using ground truth images**__: We can assess how well the segmentation algorithm works by using synthetic images generated to have similar particle seeding and contrast levels as our experimental images. With synthetic images, we know the exact location and size of the particles in each image, so we can quantify the performance of the segmentation method. 
 
-Remove image flicker: normalize background
+__**Remove image flicker**__: normalize background
 
 ## Success Criteria:
 The success of this project is the creation of open source code in either python or ImageJ/Fiji that can be distributed through a broader microbubble (particle) tracking repository. This can also result in a plugin developed for use in ImageJ to more easily segment low contrast images if we are able to develop a streamlined approach for image segmentation. The success of the code will be defined by the following:
 
-1.	Development of a repeatable and reliable method to segment low contrast images of microbubbles.
+1. Development of a repeatable and reliable method to segment low contrast images of microbubbles.
 
-2.	Successful detection of in focus microbubbles.
+2. Successful detection of in focus microbubbles.
 
-3.	Validation of segmentation using synthetic truth images.
+3. Validation of segmentation using synthetic truth images.
 
-4.	Validation of performance of the learning algorithm for detection of in focus microbubbles by seeing how well it performs on a test dataset after it has been trained on a training dataset.
+4. Validation of performance of the learning algorithm for detection of in focus microbubbles by seeing how well it performs on a test dataset after it has been trained on a training dataset.
 
 Additionally, we will publish the results obtained from the image processing and particle tracking in a series of three papers looking at different ultrasound settings and flow conditions.
 
 ## Deliverables:
-January 2017 
+__**January 2017**__
 – Thorough exploration of available image segmentation methods along with code testing the most promising methods (based on results of ~100 sample images). 
 
 – Creation of synthetic images to evaluate image segmentation. 
 
 – Hand marked locations of in focus microbubbles for ~100 images (enough to generate ground truth)
 
-February 2017 
+__**February 2017**__
 – Validation of image segmentation results using synthetic images.
 
 – Machine learning code to detect in focus microbubbles using hand marked locations of ground truth
 
-March 2017
+__**March 2017**__
 – Incorporation of results with tracking code 
 
 – Write up results 
