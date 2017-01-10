@@ -68,11 +68,11 @@ Additionally, we will publish the results obtained from the image processing and
 
 ## Deliverables:
 __**January 2017**__
-– Thorough exploration of available image segmentation methods along with code testing the most promising methods (based on results of ~100 sample images). 
+* Thorough exploration of available image segmentation methods along with code testing the most promising methods (based on results of ~100 sample images). 
 
-– Creation of synthetic images to evaluate image segmentation. 
+* Creation of synthetic images to evaluate image segmentation. 
 
-– Hand marked locations of in focus microbubbles for ~100 images (enough to generate ground truth)
+* Hand marked locations of in focus microbubbles for ~100 images (enough to generate ground truth)
 
 __**February 2017**__
 – Validation of image segmentation results using synthetic images.
