@@ -75,11 +75,11 @@ __**January 2017**__
 * Hand marked locations of in focus microbubbles for ~100 images (enough to generate ground truth)
 
 __**February 2017**__
-– Validation of image segmentation results using synthetic images.
+* Validation of image segmentation results using synthetic images.
 
-– Machine learning code to detect in focus microbubbles using hand marked locations of ground truth
+* Machine learning code to detect in focus microbubbles using hand marked locations of ground truth
 
 __**March 2017**__
-– Incorporation of results with tracking code 
+* Incorporation of results with tracking code 
 
-– Write up results 
+* Write up results 
