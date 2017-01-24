@@ -23,13 +23,14 @@ however, it has not focused on microbubbles in physiologically realistic flows. 
 behavior of microbubbles in medium sized blood vessels under both uniform and pulsatile flows at a
 range of physiologically relevant Reynolds and Womersley numbers.
 
-In our experiments, high speed images are taken of microbubbles in a simulated in-vitro flow
+## Objectives:
+In our experiments, high-speed images are taken of microbubbles in a simulated in-vitro flow
 loop that replicates physiological flow conditions. During the imaging, microbubbles are insonified at
 different diagnostic ultrasound settings (varying center frequency, pulse repetition frequency, etc.),
 allowing us to characterize the effects of ultrasound on microbubbles. An in-house Lagrangian particle
 tracking algorithm is used to determine the trajectories of the microbubbles which inform and validate a
 dynamic model for the microbubbles that includes: Bjerknes force, drag, lift, and added mass.
-We use ImageJ/FIJI, an open source image processing program, to post-process the high speed
+We use ImageJ/FIJI, an open source image processing program, to post-process the high-speed
 images taken for each experiment. Each experiment contains 5500 images (~10 GB) taken at 1000 frames
 per second. First, we threshold the images using built-in ImageJ/FIJI functionality to separate the bubbles
 from the background of the image. Next, we use a function to extract information about the size and
@@ -37,8 +38,7 @@ location of the bubbles. This information is saved in a ‘txt’ file, which is
 tracking code. While our approach is promising, there are a large number of ‘false’ bubbles detected in
 this process which affects the results of our particle tracking code.
 
-## Objectives:
-Previously, we have utilized built-in global and local thresholding algorithms in ImageJ/FIJIl; however, these algorithms do not perform well due to the low contrast between the microbubbles and the background in our images. There are a large number of ‘false’ bubbles detected which affects the results of our particle tracking code. In order to improve our results, we would like to do the following:
+Previously, we have utilized built-in global and local thresholding algorithms in ImageJ/Fiji; however, these algorithms do not perform well due to the low contrast between the microbubbles and the background in our images. There are a large number of ‘false’ bubbles detected which affects the results of our particle tracking code. In order to improve our results, we would like to do the following:
 
 1. __**Improve image segmentation**__: We will determine the best image segmentation algorithm to use
 with low-contrast images in order to separate the microbubbles (foreground) from the background
